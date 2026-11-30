@@ -17,10 +17,12 @@ Polyglot is an initiative to close the linguistic divide in NLP by developing ef
 
 ## Aknowlegments
 
-Polyglot is a project funded by the Federal Ministry of Education and Research (BMBF) and the Ministry of Culture and Science of the State of North Rhine-Westphalia (MWK) as part of TRA Sustainable Futures (University of Bonn) and the Excellence Strategy of the federal and state governments.
+Polyglot is a project funded by the:
+
+- German Federal Ministry of Education and Research (BMBF) and the Ministry of Culture and Science of the State of North Rhine-Westphalia (MWK) as part of TRA Sustainable Futures (University of Bonn) and the Excellence Strategy of the federal and state governments.
+- German Federal Ministry of Research, Technology and Space (BMFTR) through the AI Methods Verbundprojekt SciLiTERA.
+- The state of North Rhine-Westphalia as part of the Lamarr Institute for Machine Learning and Artificial Intelligence.
 
 We also gratefully acknowledge access to the Marvin and Bender clusters, hosted by the University of Bonn, and maintained by the university's High Performance Computing Team. We also appreciate the support team that maintains the Bonn Analysis Facility (BAF) for its constant support and maintenance of the infrastructure we all share.
 
 In addition to these local computing resources, we gratefully acknowledge the Gauss Centre for Supercomputing e.V. (www.gauss-centre.eu) for funding this project by providing computing time on the GCS Supercomputer JUPITER Booster at the Jülich Supercomputing Centre.
-
-
