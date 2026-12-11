@@ -1,10 +1,5 @@
 <div align="center">
-  
-# Polyglot
-
-<p align="center">
-        <img src="./logo_nobg.png" alt="A cheerful cartoon-style globe character with a smiling face, wearing a headset with a microphone. A speech bubble with text lines appears near its head, suggesting conversation or chat." height="400">
-
+  <img src="./polyglot-banner.png" alt="Polyglot: foundation models for low- and mid-resource languages" width="100%">
 </div>
 
 ## Overview
