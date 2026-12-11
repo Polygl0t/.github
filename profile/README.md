@@ -37,8 +37,6 @@ Polyglot is an initiative to close the linguistic divide in NLP by developing ef
 
 ## Acknowledgments
 
-## Acknowledgments
-
 Polyglot is a project funded by:
 
 * The German Federal Ministry of Education and Research (BMBF) and the Ministry of Culture and Science of the State of North Rhine-Westphalia (MWK) as part of TRA Sustainable Futures (University of Bonn) and the Excellence Strategy of the federal and state governments.
