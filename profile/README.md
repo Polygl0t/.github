@@ -4,7 +4,7 @@
 
 ## Overview
 
-Polyglot is an initiative to close the linguistic divide in NLP by developing efficient and accessible foundation models for low and mid-resource languages. We address this imbalance by creating tools, models, and datasets that support open, sustainable, and inclusive AI development.
+Polyglot is an initiative to close the linguistic divide in NLP by developing efficient and accessible open-source foundation models for all languages. Most language technology is still built for English first, and we address this imbalance by creating tools, models, and datasets that support open, sustainable, and inclusive AI development.
 
 * The codebase used for the developemnt of our models and datasets is the foundry: <https://github.com/Polygl0t/llm-foundry>
 * All evaluations we run are integrated into our fork of the EleutherAI/lm-evaluation-harness fork: <https://github.com/Polygl0t/lm-evaluation-harness>
