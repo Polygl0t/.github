@@ -9,8 +9,10 @@ Polyglot is an initiative to close the linguistic divide in NLP by developing ef
 * The codebase used for the developemnt of our models and datasets is the foundry: <https://github.com/Polygl0t/llm-foundry>
 * All evaluations we run are integrated into our fork of the EleutherAI/lm-evaluation-harness fork: <https://github.com/Polygl0t/lm-evaluation-harness>
 * All our releases are available on Hugging Face: <https://huggingface.co/Polygl0t>
+
 ## Recent Publications 📚
 
+* **Tucano Trem3ndous: Even Better Open Source LLMs for Portuguese** | [Base](https://huggingface.co/collections/Polygl0t/tucano-3-base) | [Instruct](https://huggingface.co/collections/Polygl0t/tucano-3-instruct) | [Think](https://huggingface.co/collections/Polygl0t/tucano-3-think) | [Blog](https://huggingface.co/blog/Polygl0t/tucano3) |
 * **EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents** | [GitHub](https://github.com/Polygl0t/EvidenceQuest) | [Collection](https://huggingface.co/collections/Polygl0t/evidencequest) | [Paper](https://arxiv.org/abs/2612.16826) |
 * **Tucano 2 Cool: Better Open Source LLMs for Portuguese** | [GitHub](https://github.com/Polygl0t/llm-foundry) | [Collection](https://huggingface.co/collections/Polygl0t/tucano2) | [Paper](https://arxiv.org/abs/2603.03543) |
 * **Raising Bars, Not Parameters: LilMoo Compact Language Model for Hindi** | [GitHub](https://github.com/Polygl0t/llm-foundry) | [Collection](https://huggingface.co/collections/Polygl0t/lilmoo) | [Paper](https://arxiv.org/abs/2603.03508) |
@@ -21,6 +23,8 @@ Polyglot is an initiative to close the linguistic divide in NLP by developing ef
 
 ## News 🚀
 
+* [17/12/2026] We release [GigaWort](https://huggingface.co/datasets/Polygl0t/gigawort-v1), a 1-trillion-token German corpus with document-level quality annotations, and [Pilea-0.6B-Base](https://huggingface.co/Polygl0t/Pilea-0.6B-Base), a German language model, trained from scratch on ~998B tokens of German, English, maths and code! 🇩🇪 
+* [16/12/2026] We release [Tucano Trem3ndous](https://huggingface.co/blog/Polygl0t/tucano3), the third generation of the Tucano family, and some of the finest work we have done for Portuguese so far. 🦜
 * [11/12/2026] We release [EvidenceQuest 🧭](https://huggingface.co/collections/Polygl0t/evidencequest), A Portuguese (pt-BR) benchmark of web-agent tasks, built by weaving verifiable evidence chains, graded without an LLM judge, and replayable offline from a frozen snapshot.
 * [05/03/2026] Tucano2, LilMoo, and LilTii are released! 🦜 🐮 🐯
 * [24/07/2025] Peer-reviewed article "[Tucano: Advancing Neural Text Generation for Portuguese](https://doi.org/10.1016/j.patter.2025.101325)" is published in Patterns, with all models and datasets released on [Hugging Face](https://huggingface.co/TucanoBR).
